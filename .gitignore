@@ -1,0 +1,42 @@
+
+# WordPress
+/wp-admin/
+/wp-content/
+/wp-includes/
+/wp-config.php
+/wp-settings.php
+/wp-activate.php
+/wp-blog-header.php
+/wp-comments-post.php
+/wp-cron.php
+/wp-links-opml.php
+/wp-load.php
+/wp-login.php
+/wp-mail.php
+/wp-signup.php
+/wp-trackback.php
+/xmlrpc.php
+/index.php
+/license.txt
+/readme.html
+
+# Composer
+/vendor/
+/composer.lock
+
+# Node
+/node_modules/
+/npm-debug.log
+/yarn-error.log
+
+# Build
+/build/
+/dist/
+
+# Logs
+*.log
+debug.log
+
+# OS
+.DS_Store
+Thumbs.db
