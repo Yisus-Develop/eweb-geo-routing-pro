@@ -1,0 +1,4 @@
+- **2025-10-06**: [Enlace a banderas mc-geo](../history/log.md#enlace-a-banderas-mc-geo)
+- **2025-08-24**: [estalodelaaAPIpaisProyecto taxonomía país](../history/log.md#estalodelaaapipaisproyecto-taxonomía-país)
+- **2025-09-30**: [Solución URL landing_paises](../history/log.md#solución-url-landing_paises)
+- **2025-08-24**: [Pruebas de endpoint y ACF](../history/log.md#pruebas-de-endpoint-y-acf)
